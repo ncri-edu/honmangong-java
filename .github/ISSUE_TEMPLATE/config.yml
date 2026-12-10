@@ -1,0 +1,15 @@
+
+blank_issues_enabled: false
+
+contact_links:
+  - name: "저자 Q&A"
+    url: https://github.com/ncri-edu/honmangong-java/discussions
+    about: "자바 문법 및 실습 관련 질문은 저자 Q&A를 이용해 주세요."
+
+  - name: "도서 정오표 확인"
+    url: https://github.com/ncri-edu/honmangong-java/blob/main/ERRATA.md
+    about: "이미 확인된 도서 오류 및 수정 사항을 확인합니다."
+
+  - name: "NCRI 교육 홈페이지"
+    url: http://ncri.re.kr/edu
+    about: "도서 학습지원 및 추가 교육 자료를 제공합니다."
